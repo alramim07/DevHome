@@ -290,7 +290,7 @@ id, name, slug, created_at, updated_at
 
 1. **🌐 Clone the Repository**
 ```bash
-git clone https://github.com/lynsromero/DevHome.git
+git clone https://github.com/alramim07/DevHome.git
 cd DevHome
 ```
 
@@ -665,8 +665,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Support
 
-- 📧 **Email**: [sakibramim4@gmail.com](mailto:sakibramim4@gmail.com)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/lynsromero/DevHome/issues)
+- 📧 **Email**: [alramim@yahoo.com](mailto:alramim@yahoo.com)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/alramim07/DevHome/issues)
 
 ---
 
@@ -675,7 +675,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ### 🔧 Quick Start
 1. **Clone & Setup**
    ```bash
-   git clone https://github.com/lynsromero/DevHome.git
+   git clone https://github.com/alramim07/DevHome.git
    cd DevHome
    composer run setup
    ```
@@ -794,8 +794,8 @@ BROWSERSHOT_CHROME_PATH=/usr/bin/google-chrome
 
 ## 📞 Support
 
-- 📧 **Email**: [sakibramim4@gmail.com](mailto:sakibramim4@gmail.com)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/lynsromero/DevHome/issues)
+- 📧 **Email**: [alramim@yahoo.com](mailto:alramim@yahoo.com)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/alramim07/DevHome/issues)
 
 ---
 
